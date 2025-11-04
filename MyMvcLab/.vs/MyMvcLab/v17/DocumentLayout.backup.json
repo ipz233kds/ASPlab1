@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASPLabs\\MyMvcLab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E05059B-1237-4627-B69A-86DC28C77646}|MyMvcLab\\MyMvcLab.csproj|d:\\asplabs\\mymvclab\\mymvclab\\controllers\\labcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E05059B-1237-4627-B69A-86DC28C77646}|MyMvcLab\\MyMvcLab.csproj|solutionrelative:mymvclab\\controllers\\labcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E05059B-1237-4627-B69A-86DC28C77646}|MyMvcLab\\MyMvcLab.csproj|d:\\asplabs\\mymvclab\\mymvclab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E05059B-1237-4627-B69A-86DC28C77646}|MyMvcLab\\MyMvcLab.csproj|solutionrelative:mymvclab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E05059B-1237-4627-B69A-86DC28C77646}|MyMvcLab\\MyMvcLab.csproj|d:\\asplabs\\mymvclab\\mymvclab\\views\\lab\\info.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E05059B-1237-4627-B69A-86DC28C77646}|MyMvcLab\\MyMvcLab.csproj|solutionrelative:mymvclab\\views\\lab\\info.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E05059B-1237-4627-B69A-86DC28C77646}|MyMvcLab\\MyMvcLab.csproj|d:\\asplabs\\mymvclab\\mymvclab\\models\\labinfoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E05059B-1237-4627-B69A-86DC28C77646}|MyMvcLab\\MyMvcLab.csproj|solutionrelative:mymvclab\\models\\labinfoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E05059B-1237-4627-B69A-86DC28C77646}|MyMvcLab\\MyMvcLab.csproj|d:\\asplabs\\mymvclab\\mymvclab\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E05059B-1237-4627-B69A-86DC28C77646}|MyMvcLab\\MyMvcLab.csproj|solutionrelative:mymvclab\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ASPLabs\\MyMvcLab\\MyMvcLab\\Program.cs",
+              "RelativeDocumentMoniker": "MyMvcLab\\Program.cs",
+              "ToolTip": "D:\\ASPLabs\\MyMvcLab\\MyMvcLab\\Program.cs",
+              "RelativeToolTip": "MyMvcLab\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T15:03:00.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Info.cshtml",
+              "DocumentMoniker": "D:\\ASPLabs\\MyMvcLab\\MyMvcLab\\Views\\Lab\\Info.cshtml",
+              "RelativeDocumentMoniker": "MyMvcLab\\Views\\Lab\\Info.cshtml",
+              "ToolTip": "D:\\ASPLabs\\MyMvcLab\\MyMvcLab\\Views\\Lab\\Info.cshtml",
+              "RelativeToolTip": "MyMvcLab\\Views\\Lab\\Info.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T14:48:50.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LabInfoViewModel.cs",
+              "DocumentMoniker": "D:\\ASPLabs\\MyMvcLab\\MyMvcLab\\Models\\LabInfoViewModel.cs",
+              "RelativeDocumentMoniker": "MyMvcLab\\Models\\LabInfoViewModel.cs",
+              "ToolTip": "D:\\ASPLabs\\MyMvcLab\\MyMvcLab\\Models\\LabInfoViewModel.cs*",
+              "RelativeToolTip": "MyMvcLab\\Models\\LabInfoViewModel.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:45:21.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\ASPLabs\\MyMvcLab\\MyMvcLab\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MyMvcLab\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\ASPLabs\\MyMvcLab\\MyMvcLab\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MyMvcLab\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:06:51.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LabController.cs",
+              "DocumentMoniker": "D:\\ASPLabs\\MyMvcLab\\MyMvcLab\\Controllers\\LabController.cs",
+              "RelativeDocumentMoniker": "MyMvcLab\\Controllers\\LabController.cs",
+              "ToolTip": "D:\\ASPLabs\\MyMvcLab\\MyMvcLab\\Controllers\\LabController.cs",
+              "RelativeToolTip": "MyMvcLab\\Controllers\\LabController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:06:39.939Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

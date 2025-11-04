@@ -1,0 +1,30 @@
+﻿@model MyMvcLab.Models.LabInfoViewModel
+
+@{
+    ViewData["Title"] = "Інформація про Лабораторну";
+}
+
+<h1>Інформація про лабораторну роботу №@Model.LabNumber</h1>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th style="width: 20%;">Параметр</th>
+            <th>Значення</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>Тема</strong></td>
+            <td>@Model.Topic</td>
+        </tr>
+        <tr>
+            <td><strong>Мета</strong></td>
+            <td>@Model.Goal</td>
+        </tr>
+        <tr>
+            <td><strong>Виконавець</strong></td>
+            <td>@Model.Author</td>
+        </tr>
+    </tbody>
+</table>
